@@ -2,7 +2,7 @@
 
 import React from 'react';
 import Image from 'next/image';
-import { ShieldCheck, Zap, Clock, MessageCircle, ArrowRight, CheckCircle2, Star, Sparkles, Bike } from 'lucide-react';
+import { ShieldCheck, Zap, Clock, MessageCircle, ArrowRight, CheckCircle2, Star, Sparkles } from 'lucide-react';
 import { ScaLogo } from './ScaLogo';
 import hondaBros160Img from '@/src/assets/images/honda_bros_160_trail_1790115471607.jpg';
 
@@ -126,14 +126,6 @@ export const Hero: React.FC<HeroProps> = ({ whatsappNumber }) => {
                 <MessageCircle className="w-5 h-5 fill-slate-950" />
                 <span>ALUGAR NO WHATSAPP • (54) 99613-9870</span>
                 <ArrowRight className="w-5 h-5" />
-              </a>
-
-              <a
-                href="#motos"
-                className="flex items-center justify-center gap-2 px-6 py-4 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 font-bold text-base border border-slate-700 transition-all"
-              >
-                <Bike className="w-5 h-5 text-amber-400" />
-                <span>Ver Modelos Disponíveis</span>
               </a>
             </div>
 
