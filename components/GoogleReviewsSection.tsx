@@ -24,223 +24,305 @@ interface Review {
 
 const GOOGLE_REVIEWS: Review[] = [
   {
-    id: 'rev-elisandro',
-    author: 'Elisandro Benvinda',
-    avatarBg: 'bg-emerald-700',
-    initials: 'E',
-    timeAgo: 'Há 8 horas',
-    rating: 5,
-    statsText: 'Local Guide • 9 avaliações • 1 foto',
-    comment: 'Ótima locadora moto muito boa preço justo, bom atendimento e pontualidade na entrega pro cliente gostei muito assim que precisar vou locar novamente',
-    isNew: true,
-    isLocalGuide: true
-  },
-  {
-    id: 'rev-tael',
-    author: 'Tael Almeida',
+    id: 'rev-1',
+    author: "Dieisson Vieira",
     avatarBg: 'bg-blue-600',
-    initials: 'T',
-    timeAgo: 'Há 1 semana',
+    initials: "DV",
+    timeAgo: "dez. de 2026",
     rating: 5,
-    statsText: '2 avaliações • 0 foto',
-    comment: 'Atendimento muito bom e recomendo 💥💥💥',
+    statsText: 'Avaliação no Google',
+    comment: "Empresa seria, moto nova em excelente estado de conservação! Indico",
     isNew: true
   },
   {
-    id: 'rev-guilherme',
-    author: 'Guilherme Ribas',
+    id: 'rev-2',
+    author: "Pedrinho Sperafico",
     avatarBg: 'bg-amber-600',
-    initials: 'G',
-    timeAgo: 'Há 2 semanas',
+    initials: "PS",
+    timeAgo: "nov. de 2026",
     rating: 5,
-    statsText: '4 avaliações • 0 foto',
-    comment: 'Motos de qualidade e total segurança na hora de locar, recomendo 👏🏻👏🏻',
-    isNew: true
+    statsText: 'Avaliação no Google',
+    comment: "Ótima experiência. Super indico"
   },
   {
-    id: '1',
-    author: 'Adriana F Hartmann',
-    avatarBg: 'bg-pink-700',
-    initials: 'A',
-    timeAgo: 'Há 29 semanas',
-    rating: 5,
-    statsText: '4 avaliações',
-    comment: 'Muito boa!! O Luis foi muito gentil!! Só elogios à moto e ao atendimento!!! Se um dia voltar a alugar, com certeza, será com ele!!!',
-    ownerReply: {
-      author: 'SCA Locadora de Motos',
-      timeAgo: 'Há 29 semanas',
-      text: 'SCA Locadora de motos, agradece a preferência, Sempre dispostos a bem atender as necessidades de todos.'
-    }
-  },
-  {
-    id: '2',
-    author: 'Paulo Santos',
-    avatarBg: 'bg-amber-600',
-    initials: 'P',
-    timeAgo: 'Há 29 semanas',
-    rating: 5,
-    statsText: '3 avaliações',
-    comment: 'Super recomendo, otimo atendimento do começo ao fim da locação. Moto econômica e de extrema qualidade!',
-    ownerReply: {
-      author: 'SCA Locadora de Motos',
-      timeAgo: 'Há 29 semanas',
-      text: 'SCA Locadora de motos agradece a preferência e parceria!'
-    }
-  },
-  {
-    id: '3',
-    author: 'Eduardo Rodrigues',
-    avatarBg: 'bg-blue-600',
-    initials: 'E',
-    timeAgo: 'Há 8 semanas',
-    rating: 5,
-    statsText: '1 avaliação',
-    comment: 'Recomendo, fui muito bem atendido'
-  },
-  {
-    id: '4',
-    author: 'Vair Papas',
-    avatarBg: 'bg-emerald-600',
-    initials: 'V',
-    timeAgo: 'Há 10 semanas',
-    rating: 5,
-    statsText: '3 avaliações',
-    comment: 'Excelente atendimento! Trabalho como motoboy e precisei deixar minha moto na oficina por 3 dias. Para não ficar parado, aluguei e resolvi tudo rapidamente!'
-  },
-  {
-    id: '5',
-    author: 'Allisson Cargnelutti',
-    avatarBg: 'bg-slate-700',
-    initials: 'A',
-    timeAgo: 'Há 11 semanas',
-    rating: 5,
-    statsText: '1 avaliação',
-    comment: 'Ótimo atendimento Motos muito boas Me ajudou quando mais precisava ✔️'
-  },
-  {
-    id: '6',
-    author: 'Henrique Ziegler',
-    avatarBg: 'bg-indigo-600',
-    initials: 'H',
-    timeAgo: 'Há 11 semanas',
-    rating: 5,
-    statsText: '1 avaliação',
-    comment: 'Bom atendimento, agilidade comprometimento tudo ok.'
-  },
-  {
-    id: '7',
-    author: 'Iury Laimer Bueno',
-    avatarBg: 'bg-cyan-700',
-    initials: 'I',
-    timeAgo: 'Há 12 semanas',
-    rating: 5,
-    statsText: '2 avaliações',
-    comment: 'Atendimento de primeira, moto impecável e processo super ágil.'
-  },
-  {
-    id: '8',
-    author: 'alessandro mateus',
-    avatarBg: 'bg-[teal-700]',
-    initials: 'A',
-    timeAgo: 'Há 15 semanas',
-    rating: 5,
-    statsText: '1 avaliação',
-    comment: 'Ótima locadora, aprovou super rápido e a moto é excelente!'
-  },
-  {
-    id: '9',
-    author: 'Matheus Marques',
-    avatarBg: 'bg-blue-500',
-    initials: 'M',
-    timeAgo: 'Há 35 semanas',
-    rating: 5,
-    statsText: '1 avaliação',
-    comment: 'Atendimento nota dez, motos revisadas e novas parabéns'
-  },
-  {
-    id: '10',
-    author: 'Felipe Zoehler',
-    avatarBg: 'bg-slate-700',
-    initials: 'F',
-    timeAgo: 'Há 40 semanas',
-    rating: 5,
-    statsText: '5 avaliações',
-    comment: 'Ótimo atendimento, fácil contratação e preços justos. Recomendo. Obg Luis.'
-  },
-  {
-    id: '11',
-    author: 'Alexandre Da Silva',
-    avatarBg: 'bg-amber-700',
-    initials: 'A',
-    timeAgo: 'Há 40 semanas',
-    rating: 5,
-    statsText: '2 avaliações',
-    comment: 'Ótimo serviço prestado do começo ao fim, profissionalismo 100%'
-  },
-  {
-    id: '12',
-    author: 'Vitoria emanuele Da silva amorim',
+    id: 'rev-3',
+    author: "Leonilson Dos Santos",
     avatarBg: 'bg-rose-600',
-    initials: 'V',
-    timeAgo: 'Há 51 semanas',
+    initials: "LD",
+    timeAgo: "out. de 2026",
     rating: 5,
-    statsText: '2 avaliações',
-    comment: 'Minha experiência com a empresa foi ótima tive total apoio'
+    statsText: 'Avaliação no Google',
+    comment: "Ótimo atendimento"
   },
   {
-    id: '13',
-    author: 'Guilherme Maximo',
-    avatarBg: 'bg-pink-600',
-    initials: 'G',
-    timeAgo: '17 de mai. de 2025',
-    rating: 5,
-    statsText: '1 avaliação',
-    comment: 'Excelente atendimento e compromisso com o cliente.'
-  },
-  {
-    id: '14',
-    author: 'Luís Eduardo Vieira',
-    avatarBg: 'bg-purple-700',
-    initials: 'L',
-    timeAgo: '17 de mai. de 2025',
-    rating: 5,
-    statsText: '2 avaliações',
-    comment: 'Ótimas motos, atendimento e comprometimento da locadora, recomendo.'
-  },
-  {
-    id: '15',
-    author: 'jose soares',
-    avatarBg: 'bg-teal-700',
-    initials: 'J',
-    timeAgo: '31 de mar. de 2025',
-    rating: 5,
-    statsText: '1 avaliação',
-    comment: 'Excelente atendimento e atenção e a motocicleta praticamente nova ,sem contar na praticidade em fazer a locação tudo dentro dos padrões legais.'
-  },
-  {
-    id: '16',
-    author: 'Mateus Diasmoreira',
-    avatarBg: 'bg-purple-600',
-    initials: 'M',
-    timeAgo: '28 de mar. de 2025',
-    rating: 5,
-    statsText: '1 avaliação',
-    comment: 'ótimas motocicletas e atendimento de qualidade e confiança!'
-  },
-  {
-    id: '17',
-    author: 'Eder Rosa de Abreu',
+    id: 'rev-4',
+    author: "João vitor Rodrigues",
     avatarBg: 'bg-indigo-600',
-    initials: 'E',
-    timeAgo: '11 de mar. de 2025',
+    initials: "JV",
+    timeAgo: "out. de 2026",
     rating: 5,
-    statsText: '1 avaliação',
-    comment: 'Recomendo SCA Locadora de motos'
+    statsText: 'Avaliação no Google',
+    comment: "Motos boas e revisadas, atendimento excelente nota mil, super recomendo"
+  },
+  {
+    id: 'rev-5',
+    author: "fabio ferreira",
+    avatarBg: 'bg-teal-600',
+    initials: "FF",
+    timeAgo: "out. de 2026",
+    rating: 5,
+    statsText: 'Avaliação no Google',
+    comment: "Transporte de excelente qualidade e bem cuidados. O Dono é uma excelente pessoa, trata sempre com respeito e cordialidade aos seus locatários..."
+  },
+  {
+    id: 'rev-6',
+    author: "elisandro benvinda",
+    avatarBg: 'bg-orange-600',
+    initials: "EB",
+    timeAgo: "set. de 2026",
+    rating: 5,
+    statsText: 'Avaliação no Google',
+    comment: "Ótima locadora moto muito boa preço justo, bom atendimento e pontualidade na entrega pro cliente gostei e recomendo."
+  },
+  {
+    id: 'rev-7',
+    author: "Tael Almeida",
+    avatarBg: 'bg-cyan-700',
+    initials: "TA",
+    timeAgo: "set. de 2026",
+    rating: 5,
+    statsText: 'Avaliação no Google',
+    comment: "Atendimento muito bom e recomendo 💥💥💥"
+  },
+  {
+    id: 'rev-8',
+    author: "Guilherme Ribas",
+    avatarBg: 'bg-violet-600',
+    initials: "GR",
+    timeAgo: "set. de 2026",
+    rating: 5,
+    statsText: 'Avaliação no Google',
+    comment: "Motos de qualidade e total segurança na hora de locar, recomendo 👏🏻👏🏻"
+  },
+  {
+    id: 'rev-9',
+    author: "Douglas auto center Mecânica e serviço em gerais",
+    avatarBg: 'bg-lime-700',
+    initials: "DA",
+    timeAgo: "ago. de 2026",
+    rating: 5,
+    statsText: 'Avaliação no Google',
+    comment: "Ótimo atendimento"
+  },
+  {
+    id: 'rev-10',
+    author: "bruna bru",
+    avatarBg: 'bg-emerald-700',
+    initials: "BB",
+    timeAgo: "jun. de 2026",
+    rating: 5,
+    statsText: 'Avaliação no Google',
+    comment: "Ótimo atendimento e comprometimento!"
+  },
+  {
+    id: 'rev-11',
+    author: "Henrique Santos",
+    avatarBg: 'bg-blue-600',
+    initials: "HS",
+    timeAgo: "jun. de 2026",
+    rating: 5,
+    statsText: 'Avaliação no Google',
+    comment: "Recomendo"
+  },
+  {
+    id: 'rev-12',
+    author: "Eduardo Rodrigues",
+    avatarBg: 'bg-amber-600',
+    initials: "ER",
+    timeAgo: "jun. de 2026",
+    rating: 5,
+    statsText: 'Avaliação no Google',
+    comment: "Recomendo, fui muito bem atendido"
+  },
+  {
+    id: 'rev-13',
+    author: "Vair Papas",
+    avatarBg: 'bg-rose-600',
+    initials: "VP",
+    timeAgo: "mai. de 2026",
+    rating: 5,
+    statsText: 'Avaliação no Google',
+    comment: "Excelente atendimento! Trabalho como motoboy e precisei deixar minha moto na oficina por 3 dias. Para não ficar sem trabalhar, aluguei uma moto e foi tudo muito rápido, sem burocracia. A moto estava em ótimo estado, limpa e revisada. Preço justo e atendimento nota 10. Recomendo demais!"
+  },
+  {
+    id: 'rev-14',
+    author: "Allisson Cargnelutti",
+    avatarBg: 'bg-indigo-600',
+    initials: "AC",
+    timeAgo: "mai. de 2026",
+    rating: 5,
+    statsText: 'Avaliação no Google',
+    comment: "Ótimo atendimento Motos muito boas Me ajudou quando mais precisava✔️"
+  },
+  {
+    id: 'rev-15',
+    author: "Henrique Ziegler",
+    avatarBg: 'bg-teal-600',
+    initials: "HZ",
+    timeAgo: "mai. de 2026",
+    rating: 5,
+    statsText: 'Avaliação no Google',
+    comment: "Bom atendimento, agilidade comprometimento tudo ok."
+  },
+  {
+    id: 'rev-16',
+    author: "Adriana F Hartmann",
+    avatarBg: 'bg-orange-600',
+    initials: "AF",
+    timeAgo: "jan. de 2026",
+    rating: 5,
+    statsText: 'Avaliação no Google',
+    comment: "Muito boa!! O Luis foi muito gentil!! Só elogios à moto e ao atendimento!!! Se um dia voltar a alugar, com certeza será com eles!!!",
+    ownerReply: {
+      author: 'SCA Locadora de Motos',
+      timeAgo: "jan. de 2026",
+      text: "SCA Locadora de motos, agradece a preferência, Sempre dispostos a bem atender as necessidades de todos."
+    }
+  },
+  {
+    id: 'rev-17',
+    author: "Paulo Santos",
+    avatarBg: 'bg-cyan-700',
+    initials: "PS",
+    timeAgo: "jan. de 2026",
+    rating: 5,
+    statsText: 'Avaliação no Google',
+    comment: "Super recomendo, otimo atendimento do começo ao fim da locação. Moto econômica e com já vem com suporte para celular com carregador o que ajuda muito no dia a dia, principalmente para quem pretende utilizar para ganhar uma grana extra trabalhando com aplicativos.",
+    ownerReply: {
+      author: 'SCA Locadora de Motos',
+      timeAgo: "jan. de 2026",
+      text: "Obrigado Paulo, Por sua avaliação, Estamos sempre disponíveis para bem atender a todos."
+    }
+  },
+  {
+    id: 'rev-18',
+    author: "Matheus Marques",
+    avatarBg: 'bg-violet-600',
+    initials: "MM",
+    timeAgo: "3 de dez. de 2025",
+    rating: 5,
+    statsText: 'Avaliação no Google',
+    comment: "Atendimento nota dez, motos revisadas e novas parabéns"
+  },
+  {
+    id: 'rev-19',
+    author: "Felipe Zoehler",
+    avatarBg: 'bg-lime-700',
+    initials: "FZ",
+    timeAgo: "31 de out. de 2025",
+    rating: 5,
+    statsText: 'Avaliação no Google',
+    comment: "Ótimo atendimento, fácil contratação e preços justos. Recomendo. Obg Luis."
+  },
+  {
+    id: 'rev-20',
+    author: "Alexandre Da Silva",
+    avatarBg: 'bg-emerald-700',
+    initials: "AD",
+    timeAgo: "29 de out. de 2025",
+    rating: 5,
+    statsText: 'Avaliação no Google',
+    comment: "Ótimo serviço prestado do começo ao fim, profissionalismo 100%"
+  },
+  {
+    id: 'rev-21',
+    author: "Vitoria emanuele Da silva amorim",
+    avatarBg: 'bg-blue-600',
+    initials: "VE",
+    timeAgo: "13 de ago. de 2025",
+    rating: 5,
+    statsText: 'Avaliação no Google',
+    comment: "Minha experiência com a empresa foi ótima tive total apoio"
+  },
+  {
+    id: 'rev-22',
+    author: "Luís Eduardo Vieira",
+    avatarBg: 'bg-amber-600',
+    initials: "LE",
+    timeAgo: "17 de mai. de 2025",
+    rating: 5,
+    statsText: 'Avaliação no Google',
+    comment: "Ótimas motos, atendimento e comprometimento da locadora, recomendo."
+  },
+  {
+    id: 'rev-23',
+    author: "jose soares",
+    avatarBg: 'bg-rose-600',
+    initials: "JS",
+    timeAgo: "31 de mar. de 2025",
+    rating: 5,
+    statsText: 'Avaliação no Google',
+    comment: "Excelente atendimento e atenção e a motocicleta praticamente nova ,sem contar na praticidade em fazer a locação"
+  },
+  {
+    id: 'rev-24',
+    author: "Mateus Diasmoreira",
+    avatarBg: 'bg-indigo-600',
+    initials: "MD",
+    timeAgo: "28 de mar. de 2025",
+    rating: 5,
+    statsText: 'Avaliação no Google',
+    comment: "ótimas motocicletas e atendimento de qualidade e confiança!"
+  },
+  {
+    id: 'rev-25',
+    author: "Eder Rosa de Abreu",
+    avatarBg: 'bg-teal-600',
+    initials: "ER",
+    timeAgo: "11 de mar. de 2025",
+    rating: 5,
+    statsText: 'Avaliação no Google',
+    comment: "Recomendo Movi+ locadora de motos",
+    ownerReply: {
+      author: 'SCA Locadora de Motos',
+      timeAgo: "12 de mar. de 2025",
+      text: "Obrigado Éder."
+    }
+  },
+  {
+    id: 'rev-26',
+    author: "Pedro Elvy",
+    avatarBg: 'bg-orange-600',
+    initials: "PE",
+    timeAgo: "3 de mar. de 2025",
+    rating: 5,
+    statsText: 'Avaliação no Google',
+    comment: "Muito bom",
+    ownerReply: {
+      author: 'SCA Locadora de Motos',
+      timeAgo: "3 de mar. de 2025",
+      text: "Obrigado Pedro, sempre empenhados para melhor atende-los."
+    }
+  },
+  {
+    id: 'rev-27',
+    author: "Luiz",
+    avatarBg: 'bg-cyan-700',
+    initials: "L",
+    timeAgo: "26 de fev. de 2025",
+    rating: 5,
+    statsText: 'Avaliação no Google',
+    comment: "Atendimento de ótima qualidade Motos novas e revisadas Recomendo de mais 🦾🦾",
+    ownerReply: {
+      author: 'SCA Locadora de Motos',
+      timeAgo: "1 de mar. de 2025",
+      text: "Obrigado Luiz, empenhados em servir cada vez melhor nossos clientes."
+    }
   }
 ];
 
 export const GoogleReviewsSection: React.FC = () => {
-  const [showAllMobile, setShowAllMobile] = useState(false);
+  const [showAll, setShowAll] = useState(false);
 
   return (
     <section id="avaliacoes" className="py-16 lg:py-24 bg-slate-900 text-white border-t border-slate-800">
@@ -288,7 +370,7 @@ export const GoogleReviewsSection: React.FC = () => {
                   <Star key={i} className="w-3.5 h-3.5 fill-amber-400" />
                 ))}
               </div>
-              <span className="text-xs text-slate-400 font-medium">no Google — ver todas</span>
+              <span className="text-xs text-slate-400 font-medium">34 avaliações no Google — ver todas</span>
             </a>
           </div>
         </div>
@@ -296,12 +378,12 @@ export const GoogleReviewsSection: React.FC = () => {
         {/* Reviews Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-6">
           {GOOGLE_REVIEWS.map((review, index) => {
-            const isHiddenOnMobile = !showAllMobile && index >= 6;
+            const isHidden = !showAll && index >= 10;
             return (
               <div
                 key={review.id}
                 className={`${
-                  isHiddenOnMobile ? 'hidden md:flex' : 'flex'
+                  isHidden ? 'hidden' : 'flex'
                 } bg-slate-950 rounded-2xl border border-slate-800 p-6 flex-col justify-between space-y-4 hover:border-slate-700 transition-colors shadow-lg`}
               >
                 <div className="space-y-3">
@@ -370,19 +452,19 @@ export const GoogleReviewsSection: React.FC = () => {
           })}
         </div>
 
-        {/* Mobile View More Toggle (Max 6 on mobile by default) */}
-        <div className="md:hidden flex justify-center pt-1">
+        {/* View More Toggle (first 10 by default) */}
+        <div className="flex justify-center pt-1">
           <button
             type="button"
-            onClick={() => setShowAllMobile(!showAllMobile)}
+            onClick={() => setShowAll(!showAll)}
             className="w-full sm:w-auto px-6 py-3.5 rounded-xl bg-slate-950 hover:bg-slate-800 border border-slate-800 hover:border-slate-700 text-sm font-bold text-amber-400 flex items-center justify-center gap-2 transition-all active:scale-[0.98] shadow-lg"
           >
             <span>
-              {showAllMobile
+              {showAll
                 ? 'Mostrar menos avaliações'
-                : `Ver todas as avaliações no Google (+${GOOGLE_REVIEWS.length - 6})`}
+                : `Ver todos os depoimentos (+${GOOGLE_REVIEWS.length - 10})`}
             </span>
-            {showAllMobile ? (
+            {showAll ? (
               <ChevronUp className="w-4 h-4 text-amber-400" />
             ) : (
               <ChevronDown className="w-4 h-4 text-amber-400" />
@@ -394,7 +476,7 @@ export const GoogleReviewsSection: React.FC = () => {
         <div className="text-center pt-4">
           <div className="inline-flex items-center gap-2 text-xs text-slate-400 bg-slate-950 px-4 py-2 rounded-xl border border-slate-800">
             <ThumbsUp className="w-4 h-4 text-emerald-400" />
-            <span>Avaliações públicas extraídas da página oficial da SCA Locadora de Motos no Google</span>
+            <span>Avaliações públicas da SCA no Google, atualizadas em dezembro de 2026 — 27 depoimentos com comentário de 34 avaliações, todas 5 estrelas</span>
           </div>
         </div>
 
