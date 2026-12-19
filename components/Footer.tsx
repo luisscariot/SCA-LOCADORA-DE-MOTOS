@@ -2,7 +2,7 @@
 
 import React from 'react';
 import Link from 'next/link';
-import { MessageCircle, MapPin, Clock, ShieldCheck, Lock } from 'lucide-react';
+import { MessageCircle, MapPin, Clock, Lock, Instagram, Navigation } from 'lucide-react';
 import { ScaLogo } from './ScaLogo';
 
 interface FooterProps {
@@ -65,11 +65,11 @@ export const Footer: React.FC<FooterProps> = ({ whatsappNumber, onOpenPrivacyPol
             <div className="space-y-2 text-xs">
               <p className="flex items-center gap-2 text-slate-300">
                 <Clock className="w-4 h-4 text-amber-400 shrink-0" />
-                <span>Seg a Sex: 08h às 18h</span>
+                <span>Seg a Sáb: 08h às 18h</span>
               </p>
               <p className="flex items-center gap-2 text-slate-300">
                 <Clock className="w-4 h-4 text-amber-400 shrink-0" />
-                <span>Sábados: 08h às 12h</span>
+                <span>Domingo: fechado</span>
               </p>
               <p className="text-emerald-400 font-medium pt-1">
                 • Atendimento via WhatsApp
@@ -93,8 +93,16 @@ export const Footer: React.FC<FooterProps> = ({ whatsappNumber, onOpenPrivacyPol
 
               <p className="flex items-start gap-2 text-slate-300">
                 <MapPin className="w-4 h-4 text-blue-400 shrink-0 mt-0.5" />
-                <span>Passo Fundo — RS</span>
+                <span>Rua Miguel Vedoy, 31 — Vila Luiza, Passo Fundo/RS</span>
               </p>
+              <a href="https://www.google.com/maps/search/?api=1&query=SCA+Locadora+de+Motos+Rua+Miguel+Vedoy+31+Vila+Luiza+Passo+Fundo+RS" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 px-3 py-2 rounded-lg bg-blue-600 hover:bg-blue-500 text-white font-bold transition-colors">
+                <Navigation className="w-4 h-4" />
+                <span>Como chegar</span>
+              </a>
+              <a href="https://instagram.com/scalocadorapf" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-pink-400 font-bold hover:underline">
+                <Instagram className="w-4 h-4" />
+                <span>@scalocadorapf</span>
+              </a>
             </div>
           </div>
 
@@ -102,7 +110,7 @@ export const Footer: React.FC<FooterProps> = ({ whatsappNumber, onOpenPrivacyPol
 
         {/* Bottom Bar */}
         <div className="pt-8 border-t border-slate-900 flex flex-col sm:flex-row items-center justify-between text-[11px] text-slate-500 gap-4">
-          <p>© {new Date().getFullYear()} SCA Locadora de Motos • Passo Fundo RS. Todos os direitos reservados.</p>
+          <p>© {new Date().getFullYear()} SCA Locadora de Veículos LTDA • CNPJ 59.047.641/0001-44 • Passo Fundo/RS. Todos os direitos reservados.</p>
 
           <div className="flex flex-wrap items-center justify-center gap-4 sm:gap-6">
             {onOpenPrivacyPolicy ? (
@@ -123,10 +131,9 @@ export const Footer: React.FC<FooterProps> = ({ whatsappNumber, onOpenPrivacyPol
               </Link>
             )}
 
-            <span className="flex items-center gap-1 text-slate-400">
-              <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              Empresa Verificada & Segura
-            </span>
+            <a href="https://share.google/r78Kv9jTztskG19ze" target="_blank" rel="noopener noreferrer" className="flex items-center gap-1 text-slate-300 hover:text-amber-400 transition-colors underline underline-offset-2">
+              ★ 5,0 no Google — ver avaliações
+            </a>
           </div>
         </div>
 
