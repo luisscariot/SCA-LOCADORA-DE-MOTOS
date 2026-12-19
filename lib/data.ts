@@ -1,9 +1,9 @@
 import { StaticImageData } from 'next/image';
-import hondaCg160Img from '@/src/assets/images/honda_fan_160_user_1786141408440.jpg';
-import yamahaStreetImg from '@/src/assets/images/yamaha_street_red_1786137303307.jpg';
-import hondaScooterImg from '@/src/assets/images/honda_scooter_white_1786137326718.jpg';
-import yamahaScooterImg from '@/src/assets/images/yamaha_scooter_blue_1786137315434.jpg';
-import hondaBros160Img from '@/src/assets/images/honda_bros_160_trail_1790115471607.jpg';
+import hondaCg160Img from '@/src/assets/images/sca-cg-160-real.jpg';
+import yamahaStreetImg from '@/src/assets/images/sca-factor-150-real.jpg';
+import hondaScooterImg from '@/src/assets/images/sca-pcx-150-real.jpg';
+import yamahaScooterImg from '@/src/assets/images/sca-nmax-160-real.jpg';
+import hondaBros160Img from '@/src/assets/images/sca-bros-160-real.jpg';
 
 export interface Moto {
   id: string;
@@ -125,10 +125,10 @@ export const MOTOS_DATA: Moto[] = [
   },
   {
     id: 'honda-scooter',
-    name: 'Honda PCX',
+    name: 'Honda PCX 150',
     brand: 'Honda',
     category: 'SCOOTER URBANA',
-    engine: '124,9 cc - Flex',
+    engine: '150 cc - Flex',
     tankSize: '8.0 Litros',
     weeklyPrice: 273,
     monthlyWeeklyPrice: 273,
@@ -233,7 +233,7 @@ export const STEPS_DATA = [
   {
     step: '04',
     title: 'Retire e Comece a Rodar em Passo Fundo RS',
-    subtitle: 'Pegue a moto revisada e pronta para rodar na nossa unidade em Passo Fundo RS.'
+    subtitle: 'Pegue a moto revisada e pronta para rodar na Rua Miguel Vedoy, 31 — Vila Luiza, Passo Fundo/RS.'
   }
 ];
 
@@ -272,7 +272,7 @@ export const FAQ_DATA: FaqItem[] = [
     id: 'f5',
     category: 'Geral',
     question: 'Onde fica a SCA Locadora de Motos?',
-    answer: 'Estamos localizados na cidade de Passo Fundo RS. Atendemos você com agilidade e retirada imediata!'
+    answer: 'Estamos na Rua Miguel Vedoy, 31 — Vila Luiza, Passo Fundo/RS. A retirada é feita no local, com atendimento de segunda a sábado, das 8h às 18h. Toque em Como chegar no rodapé da página para abrir a rota no Google Maps.'
   },
   {
     id: 'f6',

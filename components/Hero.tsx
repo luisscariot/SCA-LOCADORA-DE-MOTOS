@@ -4,7 +4,7 @@ import React from 'react';
 import Image from 'next/image';
 import { ShieldCheck, Zap, Clock, MessageCircle, ArrowRight, CheckCircle2, Star, Sparkles } from 'lucide-react';
 import { ScaLogo } from './ScaLogo';
-import hondaBros160Img from '@/src/assets/images/honda_bros_160_trail_1790115471607.jpg';
+import hondaBros160Img from '@/src/assets/images/sca-bros-160-real.jpg';
 
 interface HeroProps {
   whatsappNumber: string;
@@ -71,14 +71,14 @@ export const Hero: React.FC<HeroProps> = ({ whatsappNumber }) => {
                 </div>
 
                 {/* Compact Floating Bottom Rating */}
-                <div className="absolute bottom-3 left-3 bg-slate-950/80 backdrop-blur-md px-2.5 py-1 rounded-lg border border-slate-800/80 shadow-md flex items-center gap-1.5">
+                <a href="https://share.google/r78Kv9jTztskG19ze" target="_blank" rel="noopener noreferrer" title="Ver avaliações da SCA no Google" className="absolute bottom-3 left-3 bg-slate-950/80 backdrop-blur-md px-2.5 py-1 rounded-lg border border-slate-800/80 shadow-md flex items-center gap-1.5 hover:border-amber-400/60 transition-colors">
                   <div className="flex text-amber-400">
                     {[...Array(5)].map((_, i) => (
                       <Star key={i} className="w-3 h-3 fill-amber-400" />
                     ))}
                   </div>
-                  <span className="text-[10px] text-slate-300 font-semibold">5.0</span>
-                </div>
+                  <span className="text-[10px] text-slate-300 font-semibold">5,0 no Google</span>
+                </a>
               </div>
             </div>
 
@@ -181,14 +181,14 @@ export const Hero: React.FC<HeroProps> = ({ whatsappNumber }) => {
                 </div>
 
                 {/* Compact Floating Bottom Rating */}
-                <div className="absolute bottom-3.5 left-3.5 bg-slate-950/80 backdrop-blur-md px-3 py-1.5 rounded-lg border border-slate-800/80 shadow-xl flex items-center gap-2">
+                <a href="https://share.google/r78Kv9jTztskG19ze" target="_blank" rel="noopener noreferrer" title="Ver avaliações da SCA no Google" className="absolute bottom-3.5 left-3.5 bg-slate-950/80 backdrop-blur-md px-3 py-1.5 rounded-lg border border-slate-800/80 shadow-xl flex items-center gap-2 hover:border-amber-400/60 transition-colors">
                   <div className="flex text-amber-400">
                     {[...Array(5)].map((_, i) => (
                       <Star key={i} className="w-3.5 h-3.5 fill-amber-400" />
                     ))}
                   </div>
-                  <span className="text-xs text-slate-300 font-semibold">5.0</span>
-                </div>
+                  <span className="text-xs text-slate-300 font-semibold">5,0 no Google</span>
+                </a>
 
               </div>
             </div>

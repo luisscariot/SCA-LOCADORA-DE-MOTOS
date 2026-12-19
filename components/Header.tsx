@@ -2,7 +2,7 @@
 
 import React, { useState } from 'react';
 import Link from 'next/link';
-import { MessageCircle, Menu, X, ShieldCheck } from 'lucide-react';
+import { MessageCircle, Menu, X, ShieldCheck, Instagram } from 'lucide-react';
 import { ScaLogo } from './ScaLogo';
 
 interface HeaderProps {
@@ -41,6 +41,10 @@ export const Header: React.FC<HeaderProps> = ({ whatsappNumber }) => {
 
           {/* Action Buttons */}
           <div className="hidden lg:flex items-center gap-3">
+            <a href="https://instagram.com/scalocadorapf" target="_blank" rel="noopener noreferrer" title="Instagram da SCA Locadora de Motos" className="flex items-center gap-2 px-3 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 font-semibold text-sm transition-all">
+              <Instagram className="w-4 h-4 text-pink-400" />
+              <span>@scalocadorapf</span>
+            </a>
             {/* Direct WhatsApp Call to Action */}
             <a
               href={whatsappUrl}
@@ -102,6 +106,10 @@ export const Header: React.FC<HeaderProps> = ({ whatsappNumber }) => {
             className="block py-2 text-slate-200 font-medium hover:text-amber-400"
           >
             Perguntas Frequentes
+          </a>
+          <a href="https://instagram.com/scalocadorapf" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 py-2 text-slate-200 font-medium hover:text-amber-400">
+            <Instagram className="w-4 h-4 text-pink-400" />
+            Instagram @scalocadorapf
           </a>
           <Link
             href="/politica-de-privacidade"
