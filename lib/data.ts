@@ -1,7 +1,7 @@
 import { StaticImageData } from 'next/image';
 import hondaCg160Img from '@/src/assets/images/sca-cg-160-real.jpg';
 import yamahaStreetImg from '@/src/assets/images/sca-factor-150-real.jpg';
-import hondaScooterImg from '@/src/assets/images/honda_scooter_white_1786137326718.jpg';
+import hondaScooterImg from '@/src/assets/images/sca-pcx-150-real.jpg';
 import yamahaScooterImg from '@/src/assets/images/sca-nmax-160-real.jpg';
 import hondaBros160Img from '@/src/assets/images/sca-bros-160-real.jpg';
 
@@ -125,10 +125,10 @@ export const MOTOS_DATA: Moto[] = [
   },
   {
     id: 'honda-scooter',
-    name: 'Honda PCX',
+    name: 'Honda PCX 150',
     brand: 'Honda',
     category: 'SCOOTER URBANA',
-    engine: '124,9 cc - Flex',
+    engine: '150 cc - Flex',
     tankSize: '8.0 Litros',
     weeklyPrice: 273,
     monthlyWeeklyPrice: 273,
